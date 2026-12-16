@@ -103,7 +103,6 @@ Matrix transpose(const Matrix& a) {
     return result;
 }
 
-// Проверка возможности умножения двух матриц.
 bool canMultiply(const Matrix& a, const Matrix& b) {
     if (a.empty() || b.empty()) {
         return false;
@@ -116,7 +115,6 @@ bool canMultiply(const Matrix& a, const Matrix& b) {
     return (int)a[0].size() == (int)b.size();
 }
 
-// Умножение матриц.
 Matrix multiply(const Matrix& a, const Matrix& b) {
     if (!canMultiply(a, b)) {
         return Matrix();
@@ -139,7 +137,6 @@ Matrix multiply(const Matrix& a, const Matrix& b) {
     return result;
 }
 
-// Вывод матрицы в консоль.
 void printMatrix(const Matrix& matrix) {
     for (int i = 0; i < (int)matrix.size(); i++) {
         for (int j = 0; j < (int)matrix[i].size(); j++) {
@@ -150,7 +147,6 @@ void printMatrix(const Matrix& matrix) {
     }
 }
 
-// Открытие окна выбора CSV-файла.
 bool selectCSVFile(char fileName[MAX_PATH]) {
     OPENFILENAMEA dialog = {};
 
